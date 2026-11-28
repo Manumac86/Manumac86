@@ -50,8 +50,8 @@
 
 <!-- BLOG-POST-LIST:START -->
 - [**Autonomous coding agents: choosing the stack is half the decision you now make as CEO**](https://manumartinez.dev/en/blog/agentes-de-codigo-autonomos-la-decision-de-infraestructura-q) · Nov 26, 2026
+- [**The agent doesn&#39;t remember what you asked it**](https://manumartinez.dev/en/blog/askflow) · Nov 22, 2026
 - [**A hundred ERPs, a hundred microservices**](https://manumartinez.dev/en/blog/ia-para-el-mid-market) · Nov 19, 2026
-- [**PRDs for AI products: specifying when the model is the feature**](https://manumartinez.dev/en/blog/prds-for-ai-products) · Nov 11, 2026
-- [**The accent**](https://manumartinez.dev/en/blog/el-acento) · Oct 9, 2026<!-- BLOG-POST-LIST:END -->
+- [**PRDs for AI products: specifying when the model is the feature**](https://manumartinez.dev/en/blog/prds-for-ai-products) · Nov 11, 2026<!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://manumartinez.dev/en/blog">Subscribe to the weekly newsletter →</a></p>
