@@ -6,7 +6,7 @@
   <a href="https://manumartinez.dev/en"><img src="https://img.shields.io/badge/manumartinez.dev-0c0913?style=for-the-badge&logo=googlechrome&logoColor=6fd3ad" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/emmartinez-profile-ceo/"><img src="https://img.shields.io/badge/LinkedIn-0c0913?style=for-the-badge&logo=linkedin&logoColor=6fd3ad" alt="LinkedIn" /></a>
   <a href="https://manumartinez.dev/en/blog"><img src="https://img.shields.io/badge/Newsletter-0c0913?style=for-the-badge&logo=substack&logoColor=6fd3ad" alt="Newsletter" /></a>
-  <a href="https://cal.com/emmanuel-martinez/30min"><img src="https://img.shields.io/badge/Book_a_30--min_call-6fd3ad?style=for-the-badge&logo=googlecalendar&logoColor=0c0913" alt="Book a call" /></a>
+  <a href="https://calendly.com/manumartinez-dev/first-contact"><img src="https://img.shields.io/badge/Book_a_30--min_call-6fd3ad?style=for-the-badge&logo=googlecalendar&logoColor=0c0913" alt="Book a call" /></a>
 </p>
 
 <br />
