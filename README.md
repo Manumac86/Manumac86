@@ -49,9 +49,9 @@
 ### ✦ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [**Litpane: a single window to know which agent needs me**](https://manumartinez.dev/en/blog/litpane) · Dec 22, 2026
 - [**Building Bitácora #1: I lost the thread of my own project**](https://manumartinez.dev/en/blog/construyendo-bitacora-1) · Dec 17, 2026
 - [**Is Agile dead? What the &#39;Scrum is dead&#39; debate left me with this week**](https://manumartinez.dev/en/blog/agile-ha-muerto-lo-que-me-dejo-el-debate-scrum-is-dead-esta) · Dec 11, 2026
-- [**Code agents are already the majority: is line-by-line review now a liability?**](https://manumartinez.dev/en/blog/los-agentes-de-codigo-ya-son-mayoria-seguir-revisando-linea) · Dec 3, 2026
-- [**Autonomous coding agents: choosing the stack is half the decision you now make as CEO**](https://manumartinez.dev/en/blog/agentes-de-codigo-autonomos-la-decision-de-infraestructura-q) · Nov 26, 2026<!-- BLOG-POST-LIST:END -->
+- [**Code agents are already the majority: is line-by-line review now a liability?**](https://manumartinez.dev/en/blog/los-agentes-de-codigo-ya-son-mayoria-seguir-revisando-linea) · Dec 3, 2026<!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://manumartinez.dev/en/blog">Subscribe to the weekly newsletter →</a></p>
